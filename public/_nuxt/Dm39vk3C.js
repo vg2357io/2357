@@ -1,0 +1,1 @@
+import{a1 as c,L as s}from"./BUSJbNfr.js";function f(){const e=s(!1),a=s(""),r=s("");async function t(n,l=""){if(!e.value){e.value=!0,a.value="",r.value="";try{const u=await n();return r.value=l,u}catch(u){a.value=c(u)}finally{e.value=!1}}}return{busy:e,error:a,success:r,run:t}}export{f as u};
