@@ -1,0 +1,1 @@
+import{R as o}from"./BJXJnzbN.js";import{o as e,e as r}from"./BEaUAdwB.js";import"./Bt7INT8b.js";import"./DNMieVjY.js";const n={__name:"[...slug]",setup(t){return(a,p)=>(e(),r(o))}};export{n as default};
